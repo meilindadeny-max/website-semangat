@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat Cinta & Semangat Buat Sayangku! 💕</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- LANGIT PASTEL BERGERAK --- */
+        
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Quicksand', sans-serif;
+            overflow-x: hidden;
+            background: linear-gradient(120deg, #ffdee9, #b5fffc, #ffdef3, #ffeaa7);
+            background-size: 400% 400%;
+            animation: pastelSky 10s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        @keyframes pastelSky {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        /* --- KUCING GEMUK TIDUR DI AWAN --- */
+        
+        .cloud-container {
+            position: absolute;
+            top: 8%;
+            left: -150px;
+            animation: flyCloud 22s linear infinite;
+            z-index: 1;
+        }
+        
+        .cloud-sleep {
+            position: relative;
+            text-align: center;
+        }
+        
+        .cat {
+            font-size: 3.5rem;
+            position: absolute;
+            top: -30px;
+            left: 20px;
+            animation: sleepFloat 2.5s ease-in-out infinite;
+        }
+        
+        .cloud-base {
+            width: 150px;
+            height: 55px;
+            background: #ffffff;
+            border-radius: 50px;
+            opacity: 0.95;
+            box-shadow: 0 8px 20px rgba(255, 182, 193, 0.3);
+        }
+        
+        @keyframes flyCloud {
+            0% {
+                left: -150px;
+            }
+            100% {
+                left: 100vw;
+            }
+        }
+        
+        @keyframes sleepFloat {
+            0%,
+            100% {
+                transform: translateY(0) scale(1);
+            }
+            50% {
+                transform: translateY(-8px) scale(1.03);
+            }
+        }
+        /* --- BINTANG BERKEDIP --- */
+        
+        .star {
+            position: absolute;
+            font-size: 1.8rem;
+            animation: blink 2.5s infinite ease-in-out;
+            z-index: 1;
+        }
+        
+        .s1 {
+            top: 15%;
+            right: 15%;
+            animation-delay: 0s;
+        }
+        
+        .s2 {
+            top: 50%;
+            left: 5%;
+            animation-delay: 0.8s;
+        }
+        
+        .s3 {
+            bottom: 15%;
+            right: 8%;
+            animation-delay: 1.4s;
+        }
+        
+        @keyframes blink {
+            0%,
+            100% {
+                opacity: 0.2;
+                transform: scale(0.7) rotate(0deg);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.3) rotate(15deg);
+            }
+        }
+        /* --- HATI BERJATUHAN TERUS MENERUS --- */
+        
+        .heart-rain {
+            position: fixed;
+            top: -50px;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+        }
+        
+        .heart {
+            position: absolute;
+            font-size: 2.2rem;
+            animation: fall 5s linear infinite;
+        }
+        
+        .heart:nth-child(1) {
+            left: 8%;
+            animation-duration: 4.5s;
+            animation-delay: 0s;
+        }
+        
+        .heart:nth-child(2) {
+            left: 28%;
+            animation-duration: 6s;
+            animation-delay: 1.5s;
+        }
+        
+        .heart:nth-child(3) {
+            left: 48%;
+            animation-duration: 5s;
+            animation-delay: 0.5s;
+        }
+        
+        .heart:nth-child(4) {
+            left: 72%;
+            animation-duration: 6.5s;
+            animation-delay: 2s;
+        }
+        
+        .heart:nth-child(5) {
+            left: 88%;
+            animation-duration: 4s;
+            animation-delay: 1s;
+        }
+        
+        @keyframes fall {
+            0% {
+                transform: translateY(0) rotate(0deg) scale(0.8);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(105vh) rotate(360deg) scale(1.2);
+                opacity: 0;
+            }
+        }
+        /* --- KARTU UTAMA --- */
+        
+        .main-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(15px);
+            border-radius: 40px;
+            padding: 45px 30px;
+            width: 85%;
+            max-width: 440px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(255, 105, 180, 0.3);
+            border: 5px solid #fff;
+            z-index: 10;
+            animation: cardPop 1.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        @keyframes cardPop {
+            0% {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+        
+        .flower-banner {
+            font-size: 1.8rem;
+            animation: swing 3s ease-in-out infinite;
+            display: inline-block;
+        }
+        
+        @keyframes swing {
+            0%,
+            100% {
+                transform: rotate(-5deg);
+            }
+            50% {
+                transform: rotate(5deg);
+            }
+        }
+        
+        h1 {
+            font-family: 'Fredoka One', cursive;
+            color: #ff6b81;
+            font-size: 2.3rem;
+            margin: 15px 0 10px 0;
+            text-shadow: 3px 3px #fff;
+        }
+        
+        .love-text {
+            color: #57606f;
+            font-size: 1.15rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        /* --- BERUANG MEMELUK HATI BESAR --- */
+        
+        .bear-container {
+            position: relative;
+            display: inline-block;
+            margin: 25px 0;
+        }
+        
+        .cute-bear {
+            font-size: 5rem;
+            position: relative;
+            z-index: 5;
+            animation: bearWave 2s ease-in-out infinite;
+        }
+        
+        .big-heart {
+            font-size: 5.5rem;
+            color: #ff4757;
+            position: absolute;
+            top: -12px;
+            left: -5px;
+            z-index: 4;
+            animation: heartBeat 1s ease-in-out infinite;
+        }
+        
+        @keyframes bearWave {
+            0%,
+            100% {
+                transform: translateY(0) rotate(-3deg);
+            }
+            50% {
+                transform: translateY(-4px) rotate(3deg);
+            }
+        }
+        
+        @keyframes heartBeat {
+            0%,
+            100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.08);
+            }
+        }
+        /* --- POP-UP INTERAKTIF MURNI CSS (MENGGUNAKAN DETAILS) --- */
+        
+        details {
+            margin: 15px 0;
+            position: relative;
+        }
+        /* Menghilangkan segitiga bawaan browser */
+        
+        summary {
+            list-style: none;
+            outline: none;
+        }
+        
+        summary::-webkit-details-marker {
+            display: none;
+        }
+        /* Tombol Pemicu Pop-up */
+        
+        .pop-trigger {
+            background: #ff7675;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            display: inline-block;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 118, 117, 0.4);
+            transition: 0.3s;
+            font-size: 1rem;
+            border: 2px solid #fff;
+        }
+        
+        .pop-trigger:hover {
+            transform: scale(1.08);
+            background: #ff5252;
+        }
+        /* Isi Pop-up Konten */
+        
+        .pop-content {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.9);
+            background: #fff0f3;
+            border: 4px dashed #ff6b81;
+            padding: 25px;
+            border-radius: 25px;
+            width: 280px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+            z-index: 100;
+            animation: popUpShow 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+        
+        @keyframes popUpShow {
+            to {
+                transform: translate(-50%, -50%) scale(1);
+            }
+        }
+        
+        .pop-content h3 {
+            margin-top: 0;
+            color: #ff4757;
+            font-family: 'Fredoka One', cursive;
+        }
+        
+        .pop-content p {
+            color: #57606f;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        /* Tombol Tutup Pop-up */
+        
+        .close-btn {
+            background: #ff6b81;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+        /* Backdrop Gelap saat Pop-up Aktif */
+        
+        details[open] .pop-backdrop {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.2);
+            z-index: 99;
+        }
+        /* --- ICON PENYEMANGAT BAWAH --- */
+        
+        .cheer-icons {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+        
+        .icon-item {
+            background: #ffffff;
+            padding: 12px 18px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            color: #ff6b81;
+            box-shadow: 0 8px 15px rgba(255, 182, 193, 0.2);
+            border: 2px solid #fff;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        
+        .icon-item:hover {
+            transform: translateY(-8px) rotate(-3deg);
+            background: #fff0f3;
+            box-shadow: 0 12px 20px rgba(255, 105, 180, 0.3);
+        }
+        
+        .close-btn {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            background: #ffb6d9;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: .3s;
+        }
+        
+        .close-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 20px 10px;
+                align-items: flex-start;
+            }
+            .main-card {
+                width: 100%;
+                max-width: 100%;
+                padding: 25px 18px;
+                border-radius: 25px;
+                margin: 20px 0;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+            .love-text {
+                font-size: 1rem;
+            }
+            .flower-banner {
+                font-size: 1.5rem;
+            }
+            .cute-bear,
+            .big-heart {
+                font-size: 4rem;
+            }
+            .pop-content {
+                width: 85%;
+                max-width: 330px;
+                padding: 20px;
+            }
+            .cheer-icons {
+                flex-direction: column;
+                gap: 12px;
+                align-items: center;
+            }
+            .icon-item,
+            .pop-trigger {
+                width: 100%;
+                max-width: 260px;
+                text-align: center;
+                box-sizing: border-box;
+            }
+            .cloud-container {
+                display: none;
+            }
+            .star {
+                font-size: 1.3rem;
+            }
+        }
+        
+        .close-btn {
+            width: 100%;
+            padding: 12px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 20px;
+            background: #ffb6d9;
+            color: #fff;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        .pop-content {
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+        
+        .cheer-icons {
+            display: flex;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="heart-rain">
+        <div class="heart">💖</div>
+        <div class="heart">💝</div>
+        <div class="heart">💕</div>
+        <div class="heart">💗</div>
+        <div class="heart">💓</div>
+    </div>
+
+    <div class="star s1">⭐</div>
+    <div class="star s2">⭐</div>
+    <div class="star s3">⭐</div>
+
+    <div class="cloud-container">
+        <div class="cloud-sleep">
+            <span class="cat">🐱💤</span>
+            <div class="cloud-base"></div>
+        </div>
+    </div>
+
+    <main class="main-card">
+        <div class="flower-banner">🌸 ✨ 🧸 ✨ 🌸</div>
+        <h1>Semangat Terus, Sayang!</h1>
+
+        <p class="love-text">
+            "Hari ini mungkin melelahkan, tapi ingat ada aku yang selalu sayang dan bangga banget sama kamu. Kamu hebat, ayo senyum dulu! 😊"
+        </p>
+
+        <div class="bear-container">
+            <div class="big-heart">❤️</div>
+            <div class="cute-bear">🧸</div>
+        </div>
+
+        <details id="loveLetter">
+            <summary class="pop-trigger">Buka Surat Cinta ✉️</summary>
+
+            <div class="pop-backdrop"></div>
+
+            <div class="pop-content">
+                <h3>Pesan Spesial Buatmu! 🌸</h3>
+                <p>
+                    "KKN memang capek, kadang panas, kadang banyak revisi, kadang juga ada hal-hal yang nggak sesuai rencana. Tapi aku yakin kamu bisa melewati semuanya. Kerjain pelan-pelan ya, jangan lupa istirahat, minum air yang cukup, dan jangan sampai telat makan. Semangat
+                    terus yaa, aku selalu dukung kamu dari sini. Peluk dan cium paling hangat buat kamu, mwah! 💋🤍"
+                </p>
+
+                <button class="close-btn" onclick="closeLetter()">
+            Tutup 🌸
+        </button>
+            </div>
+        </details>
+
+        <script>
+            function closeLetter() {
+                document.getElementById("loveLetter").removeAttribute("open");
+            }
+        </script>
+
+        <div class="cheer-icons">
+
+            <details style="margin:0;">
+                <summary class="icon-item">🧋 Boba</summary>
+
+                <div class="pop-backdrop" onclick="this.closest('details').removeAttribute('open')"></div>
+
+                <div class="pop-content">
+                    <h3>Boba Virtual Anti-Stres! 🧋</h3>
+                    <p>
+                        Ini boba manis spesial penambah energi khusus buat jein yang paling manis sedunia! Diminum ya, biarpun lewat layar hehe~
+                    </p>
+
+                    <button class="close-btn" onclick="this.closest('details').removeAttribute('open')">
+            Hehe iyaaa 🥰
+        </button>
+                </div>
+            </details>
+
+            <details style="margin:0;">
+                <summary class="icon-item">🍰 Puk-puk</summary>
+
+                <div class="pop-backdrop" onclick="this.closest('details').removeAttribute('open')"></div>
+
+                <div class="pop-content">
+                    <h3>Puk-puk & Peluk Kencang! 🤗</h3>
+                    <p>
+                        *Puk-puk kepala jenn dari jauh* <br> Kamu udah berusaha yang terbaik hari ini. Sini peluk dulu biar capeknya hilang semua!
+                    </p>
+
+                    <button class="close-btn" onclick="this.closest('details').removeAttribute('open')">
+            Hehe iyaaa 🥰
+        </button>
+                </div>
+            </details>
+
+        </div>
+    </main>
+
+</body>
+
+</html>
